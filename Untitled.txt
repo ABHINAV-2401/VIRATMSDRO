@@ -1,0 +1,59 @@
+
+
+
+********************************
+continoues data
+
+. float type data
+. weight:60.5 kgs
+.height:152.5cm
+
+discrete
+. backlogs
+********************************************************************************************-
+
+*** 	Nominal level
+. there is no realation between the names
+
+*** oridanary level
+1.flop average hit superhit blockbuster
+2.bronze sliver gold
+3.primary secondary
+
+***Interval level
+1.ex:temepetature
+2.zero Iq level doesnot indicates no knowledge
+3.zero degree does not indicates no temperature
+
+** ratio level
+1.numerical data
+2.has zero point
+.0cm= no height
+3.it does not have negative values
+4.length mass
+---------------------------------------------------------------------------------------------------
+
+ratio===temp no negative
+
+1.temp has negative values
+2.temp can not take ratio
+3.so it is not ratio level
+4.it is an interval level
+5. no true zero point
+-------------------------------------------------------------------------------------------
+population vs sample
+
+pouulation: collection of all the data or objrcts or items
+             each and every person in the world population
+
+sample: sub set of population
+        consider entire world as population
+
+in real time population never exist
+client has 1 lakh customerdata==== this is a population 
+working on population 
+
+**************** 
+inferential statistics:analyse on sample draw the conclusions on populations
+descriptive statistics: analyse  on population.draw the conclusions 
+         
